@@ -152,8 +152,8 @@ AI-Plastic-Wate-Classifier/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Nikesh1626/AI-Plastic-Wate-Classifier.git
-cd AI-Plastic-Wate-Classifier
+git clone https://github.com/MohammadAsad123/AI-Plastic-Waste-Classifier.git
+cd AI-Plastic-Waste-Classifier
 ```
 
 ### 2. Create Virtual Environment
@@ -451,7 +451,7 @@ Contributions are welcome! To contribute:
 This project is licensed under the MIT License - see [LICENSE](LICENSE) file for details.
 
 ```
-Copyright (c) 2026 Nikesh Parihar
+Copyright (c) 2026 Mohammad Asad
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -460,9 +460,9 @@ in the Software without restriction...
 
 ## 👤 Author
 
-**Nikesh Parihar**
-- GitHub: [@Nikesh1626](https://github.com/Nikesh1626)
-- LinkedIn: https://www.linkedin.com/in/nikeshparihar26/
+**Mohammad Asad**
+- GitHub: [@MohammadAsad123](https://github.com/MohammadAsad123).
+- LinkedIn: https://www.linkedin.com/in/mohammad-asad-ansari-b287263a9/
 
 ## 🙏 Acknowledgments
 
@@ -478,7 +478,7 @@ in the Software without restriction...
 If you encounter any issues or have questions:
 
 1. Check [Troubleshooting](#troubleshooting) section
-2. Review existing [GitHub Issues](https://github.com/Nikesh1626/AI-Plastic-Wate-Classifier/issues)
+2. Review existing [GitHub Issues](https://github.com/MohammadAsad123/AI-Plastic-Waste-Classifier/issues).
 3. Create new issue with:
    - Detailed error message
    - Steps to reproduce
